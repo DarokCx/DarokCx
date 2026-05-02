@@ -3,7 +3,6 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/erik-cadieux/"><img src="https://img.shields.io/badge/LinkedIn-Erik_Cadieux-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
-  <img src="https://img.shields.io/badge/Location-Gatineau%2C_QC-green?style=flat-square"/>
   <img src="https://img.shields.io/badge/Open_to-Consulting_%26_Employment-brightgreen?style=flat-square"/>
   <img src="https://img.shields.io/badge/Languages-FR_%7C_EN-blue?style=flat-square"/>
 </p>
@@ -59,8 +58,8 @@ With **19+ years in IT infrastructure** and hands-on expertise building producti
 
 ## 💼 Background
 
-- 🏢 Currently consulting via **Recursal.AI** — AI adoption for private and corporate clients
-- 🏦 Previously delivered **Phase I RAG knowledge base** for a 10,000+ employee financial firm on AWS
+- 🏢 Currently consulting via **independent consulting.AI** — AI adoption for private and corporate clients
+- 🏦 Previously delivered **Phase I RAG knowledge base** for a 10,000+ contractor financial firm on AWS
 - 🎙️ Speaker / attendee — **Rendez-vous numérique 2026**, Quebec tech ecosystem
 - 🖥️ Deep background in Windows infrastructure, RAID, TLS, PowerShell, enterprise networking
 
