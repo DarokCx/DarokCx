@@ -70,3 +70,5 @@ With **19+ years in IT infrastructure** and hands-on expertise building producti
   <i>Available for consulting mandates, corporate AI training, and full-time opportunities.</i><br/>
   <a href="https://www.linkedin.com/in/erik-cadieux/">Connect on LinkedIn →</a>
 </p>
+
+<!-- Stats widget added -->
